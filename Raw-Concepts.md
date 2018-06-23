@@ -6,6 +6,14 @@ All raw concept art and ideas will be put here until they are more developed and
 
 First things first, boss battles. We've decided, what's the point of going around the world if you can't fight popular world leaders? So here are some rough concepts that we'll discuss at the next meeting.
 
+![Angela Murderkill](image/Angela_Muderkill)
+![President Babyhands](image/President_Babyhands)
+![The Atomic Ninja](image/The_Atomic_Ninja)
+![Soy Boy](image/Soy_Boy)
+![Soy Boy Brows](image/Soy_Boy_Eyebrows)
+![Soy Boy Flexing](image/Soy_Boy_Flexing)
+![Soy Boy Skinny Arms](image/Soy_Boy_Skinny_Arms)
+
 
 
 ## Player Items
