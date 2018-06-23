@@ -6,14 +6,16 @@ All raw concept art and ideas will be put here until they are more developed and
 
 First things first, boss battles. We've decided, what's the point of going around the world if you can't fight popular world leaders? So here are some rough concepts that we'll discuss at the next meeting.
 
-##Player Items
 
-##Player
 
-##NPCs
+## Player Items
 
-##Levels
+## Player
 
-##Assets
+## NPCs
 
-##Misc
+## Levels
+
+## Assets
+
+## Misc
