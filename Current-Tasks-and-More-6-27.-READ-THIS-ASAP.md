@@ -65,25 +65,28 @@ about this list of tasks, or needs more information, please contact me right awa
 
 # What Should I Be Doing??? (Dev Team Responsibilities)
 
-First of all, I'd like everyone to take a second and read the notes to team section below. It would
-mean a ton to me personally, and it'll help to rationalize our goals and stuff. Hopefully we're all
+First of all, I'd like everyone to take a second and read the notes to team section at the bottom of the page. It would
+mean a ton to me personally, and it'll help to rationalize current goals, etc. Hopefully we're all
 in a similar mindset after that, and we can get onto what goals I have for you as a singular member of the team.
 
 The tasks above are every single thing we need to do in a month. Your goals for the upcoming days are simple:
 
-1: Pick an area of development you are passionate about. If you want to code, find which coding tasks you're interested in hashing out. If you want to make 3d models, which ones sound important?
-2. Pick a secondary area of development. If you're passionate about sound, but you see that there are under-serviced areas like puzzle design or general concepts that you aren't wholly against learning, challenge yourself to learn enough about those under-serviced fields to be able to pick up some of that slack.
+### 1: Pick an area of development you are passionate about
+If you want to code, find which coding tasks you're interested in hashing out. If you want to make 3D models, which ones sound important?
+
+### 2. Pick a secondary area of development
+If you're passionate about sound, but you see that there are under-serviced areas like puzzle design or general concepts that you aren't wholly against learning, challenge yourself to learn enough about those under-serviced fields to be able to pick up some of that slack. I'd advice you begin learning the basics of those areas right away so they don't feel overwhelming when you try to tackle the problems later.
 
 Having one skill-set while developing a second will do two things: It allows you to be doubly productive, and if you're finished with or bored of one type of development you have the option to spice shit up by learning or working on the other.
 
 Your final goal is this:
 
-3. Declare your focuses for the upcoming sprint on the chat.
+### 3. Declare your focuses for the upcoming sprint on the chat.
 
 Picking out specific tasks that you want to tackle, and informing the team of what you'll be developing, means that we will all have a pretty up to date idea
 of what is getting done. It also means that we'll have a bird's-eye view of the team's strengths and weaknesses as a whole. 
 
-4. Optional stuff:
+### 4. Optional stuff:
 
 If there are tasks that you can start working on right away, I encourage you to do so. If you notice on the chat that there's stuff that has absolutely no representation, and you're worried
 about it, speak up on there. We definitely need to discuss more and more what needs to be done, and your input could be vital. Also, you may have noticed that there is a TON of concept work
