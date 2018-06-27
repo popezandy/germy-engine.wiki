@@ -66,7 +66,7 @@ about this list of tasks, or needs more information, please contact me right awa
 # What Should I Be Doing??? (Dev Team Responsibilities)
 
 First of all, I'd like everyone to take a second and read the notes to team section below. It would
-mean a ton to me personally, and it'll help to rationalize a our goals and stuff. Hopefully we're all
+mean a ton to me personally, and it'll help to rationalize our goals and stuff. Hopefully we're all
 in a similar mindset after that, and we can get onto what goals I have for you as a singular member of the team.
 
 The tasks above are every single thing we need to do in a month. Your goals for the upcoming days are simple:
