@@ -75,7 +75,7 @@ The tasks above are every single thing we need to do in a month. Your goals for 
 If you want to code, find which coding tasks you're interested in hashing out. If you want to make 3D models, which ones sound important?
 
 ### 2. Pick a secondary area of development
-If you're passionate about sound, but you see that there are under-serviced areas like puzzle design or general concepts that you aren't wholly against learning, challenge yourself to learn enough about those under-serviced fields to be able to pick up some of that slack. I'd advice you begin learning the basics of those areas right away so they don't feel overwhelming when you try to tackle the problems later.
+If you're passionate about sound, but you see that there are under-serviced areas like puzzle design or general concepts that you aren't wholly against learning, challenge yourself to learn enough about those under-serviced fields to be able to pick up some of that slack. I'd advise you begin learning the basics of those areas right away so they don't feel overwhelming when you try to tackle the problems later.
 
 Having one skill-set while developing a second will do two things: It allows you to be doubly productive, and if you're finished with or bored of one type of development you have the option to spice shit up by learning or working on the other.
 
