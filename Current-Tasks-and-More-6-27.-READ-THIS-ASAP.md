@@ -1,3 +1,7 @@
+#NOTE
+The list of available tasks is put first on this list for your convenience, as you skim that, please read sections past the task list ASAP and do the chat thing I've asked everyone to do. The sooner we start talking about what I raised there, the sooner we can start banging out these tasks.
+
+
 # List of all Current Available Tasks
 
 ## Characters-
