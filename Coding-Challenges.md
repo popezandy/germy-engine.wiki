@@ -85,3 +85,23 @@ Using Navigation Mesh will make controlling Germy just about the easiest thing o
 
 * **Finite State Behavior**
 Germy's regular finite state behavior isn't figured out entirely yet, and it will require some discussion and debate before we can implement it. The actual coding part shouldn't take more than a few hours, but designing the system right in the first place is absolutely key. Ask me for more information about how Germy should behave. 
+
+# This Page is Unfinished
+
+There are a few other coding issues that we need to work out but I don't have the time to put them all here. They are mentioned in the current tasks page (if anything says the word "coding" next to it, yeah, we need to code it). I'll now briefly mention what coding tasks remains to be expounded upon here. 
+
+* Cure Calf Lures
+* F.R.O.G. (ask me about this)
+* Mad Doctor's Rocket Shoes
+* Win Condition Area
+* Win Condition Logic
+* Advanced Puzzle Elements
+* Cure Calf AI
+* Secondary Danger Mechanics (fall death, water death, whatever)
+* Menus
+* Save/Load
+* Scene Manager
+* Falling Boulder
+* Demo Level stuff we haven't worked out yet
+
+Thanks for your interest in helping the coding portion of this game, it's a lot to handle by one's self. 
