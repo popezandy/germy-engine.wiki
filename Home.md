@@ -1,1 +1,1 @@
-Welcome to the germy-engine wiki!
+[[/images/ShittySpoopyDoctor.png|Alt Text]]Welcome to the germy-engine wiki!
