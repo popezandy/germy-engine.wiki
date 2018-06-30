@@ -21,8 +21,11 @@ Germophobia is dynamically themed. What we mean by that, is that the game is mos
 
 
 ## **Part 2: Story**
-You are a genius scientist, a madman, and a germophobe. Your life's work is a solution for all the world's diseases, aptly named "The Cure". The game starts at the pinnacle of the your career, you have completed your life's work and there is to be a press conference held at City Hall. Everyone is tuning in to see a demonstration of this "The Cure". They bring out a sick dog
+You are a genius scientist, a madman, and a germophobe. Your life's work is a solution for all the world's diseases, aptly named "The Cure". The game starts at the pinnacle of the your career, you have completed your life's work and there is to be a press conference held at City Hall. Everyone is tuning in to see a demonstration of this "The Cure". They bring out a dog sick with a cold. Everyone watches with bated breath as you administer the medicine to the dog. At first, it seems like it works. But then the dog makes a terrible cry! He starts convulsing and running around, changing size, pooping everywhere! He charges you and knocks you out. You wake up to Town Hall in a ruinous state, surrounded by your worst fear, GERMS! You have to escape!
 
+After escaping and returning home, you find your research lab in shambles. Your career as a scientist is over. You fall into despair. Some weeks later, you're watching TV, and you see that the creatures who you synthesized the cure from, the Cure Calves (placeholder name seriously) are still alive! They've just been shipped all around the world. You realize that someone sabotaged your experiment that day, and that the only way to clear your name, and stop an impending germ invasions of the world, is to find and steal enough of those calves to partially re-synthesize your cure and bring it to the President himself.
+
+The rest of the story happens after you make it to the President, the first twist. Pres lets you in, speaks with you, and then ships you off to an arctic gulag. After escaping the gulag (with newfound abilities sure) you realize that everything is completely up to you. You now need to travel the world, seeking out all different kinds of cure calves, disrupting germ research, and finding and destroying the head of Germania and his country. 
 
 ## **Part 3: Mechanics**
 
