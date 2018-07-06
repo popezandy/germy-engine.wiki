@@ -5,4 +5,4 @@ The Main Character of our game is complex. He needs to be aesthetic, interesting
 
 It helps to know what your characters needs are so that he can be created justly. This diagram ignores physics (because so far physics have been tackled and it would be redundant) to focus on the kinds of things the player needs to be able to do, as well as the kinds of things the character needs to tell the world globally in order to interact successfully.
 
-[[/images/Player_Diagram.jpg|]]
+[[/images/Player_Diagram.png|]]
